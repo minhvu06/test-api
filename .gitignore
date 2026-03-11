@@ -1,0 +1,103 @@
+# ===============================
+# .NET / C# / Visual Studio
+# ===============================
+
+# Build output
+bin/
+obj/
+out/
+
+# Visual Studio temporary files
+.vs/
+*.user
+*.suo
+*.userosscache
+*.sln.docstates
+
+# Rider
+.idea/
+
+# Visual Studio Code
+.vscode/
+
+# NuGet packages
+*.nupkg
+*.snupkg
+*.nuspec
+packages/
+.nuget/
+project.lock.json
+project.fragment.lock.json
+artifacts/
+
+# OS generated files
+*.DS_Store
+*.Thumbs.db
+*.desktop.ini
+*.log
+
+# DotNet CLI
+*.dotnet/
+*.dotnetwatch/
+global.json
+
+# ASP.NET Core / Web API
+appsettings.Development.json
+launchSettings.json
+Properties/launchSettings.json
+
+# Entity Framework Core Migrations (optional, if you want to ignore migrations locally)
+# Migrations/
+# *_MigrationSnapshot.cs
+
+# Test results
+TestResults/
+*.trx
+*.coverage
+*.coveragexml
+
+# Resharper
+_ReSharper*/
+*.DotSettings.user
+
+# Rider IDE
+.idea/
+
+# User-specific files
+*.suo
+*.user
+*.userprefs
+*.userosscache
+
+# Logs and database files
+*.log
+*.mdf
+*.ldf
+
+# Publish output
+publish/
+PublishProfiles/
+*.Publish.xml
+*.deploy.cmd
+
+# Temporary files
+*.tmp
+*.temp
+
+# Coverage tools
+coverage/
+*.lcov
+
+# Node / Frontend (if using SPA inside API)
+node_modules/
+wwwroot/dist/
+wwwroot/node_modules/
+
+# Others
+*.db
+*.bak
+*.swp
+*.swo
+
+# JetBrains Rider / WebStorm
+.idea/
